@@ -1,0 +1,11 @@
+{
+  "name": "irmak-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/studio.test.mjs",
+    "start": "node scripts/local.mjs",
+    "validate": "node scripts/validate-artifact.mjs"
+  }
+}

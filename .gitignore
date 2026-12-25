@@ -1,0 +1,7 @@
+dist/
+site.tar.gz
+.local/
+.env*
+*.sqlite*
+*.log
+outputs/
